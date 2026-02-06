@@ -1,0 +1,26 @@
+{
+  "name": "Portfolio | Manséaa Osias KINSOU",
+  "short_name": "Portfolio",
+  "description": "Portfolio professionnel d'un développeur web créatif",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/photo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/photo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["portfolio", "developer", "design"],
+  "lang": "fr"
+}
